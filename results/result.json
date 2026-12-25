@@ -1,0 +1,17 @@
+{
+ "name": "nbp_dstar_lite",
+ "group": "NAV_N",
+ "stage": "S-run",
+ "verdict": "pass",
+ "reason": "fewer expansions than A* from scratch at equal path cost",
+ "metric": "expansions / A* from scratch (lower is better)",
+ "value": 0.5411,
+ "chance": 1.0,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.001,
+ "gpu": "-1",
+ "seed": 777,
+ "date": "2026-12-26 07:10",
+ "notes": "D* Lite (Koenig & Likhachev 2002), optimised version with key modifier, own Python implementation; 100 maps, 2069 replans, goal reached 100/100, 0 cost mismatches, 40454 vs 74760 expansions; 2 s CPU; seed 777"
+}
